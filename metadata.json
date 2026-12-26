@@ -1,0 +1,6 @@
+{
+  "name": "Tiny Dungeon",
+  "description": "A charming, self-contained HTML5 Canvas tile-based dungeon crawler where you collect every key, dodge patrolling monsters and spikes, and unlock the exit across 5 handcrafted levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

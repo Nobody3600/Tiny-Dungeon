@@ -1,0 +1,10 @@
+{
+  "advertisement": {
+    "interstitial": {
+      "autoShow": false
+    }
+  },
+  "platforms": {
+    "playgama": {}
+  }
+}
